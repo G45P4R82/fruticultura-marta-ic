@@ -12,6 +12,18 @@ Nenhum dos nomes, e-mails ou trajetórias é real.
 - [Exemplo 02 — Profissional de Segurança da Informação (MO421)](exemplos/exemplo-02-carta-apresentacao.md)
 - [Exemplo 03 — Professora de Matemática em transição para IA (MO810)](exemplos/exemplo-03-carta-apresentacao.md)
 
+## Prints do formulário de inscrição (Fênix)
+
+> As telas abaixo refletem a versão atual do formulário. O IC pode atualizar o Fênix
+> a qualquer momento, alterando campos, ordem ou obrigatoriedade. Confirme sempre no
+> portal oficial.
+
+- [01 — Objetivo da inscrição](img/01-objetivo.png)
+- [02 — Disciplinas solicitadas](img/02-disciplinas.png)
+- [03 — Trabalho / Enviar](img/03-trabalho.png)
+- [04 — Documentos a enviar](img/04-documentos.png)
+- [05 — Encerramento / Finalizar](img/05-encerramento.png)
+
 ## Boas práticas
 
 - Máximo de **1 página**.
